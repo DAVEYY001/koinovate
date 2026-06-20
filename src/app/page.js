@@ -214,7 +214,7 @@ export default function HomePage() {
                 textDecoration: 'none', fontFamily: '"DM Sans", sans-serif',
                 boxShadow: '0 0 30px rgba(100,255,218,0.3)',
                 letterSpacing: '0.02em',
-              }}>Start Free — No KYC →</Link>
+              }}>Start Free —→</Link>
               <Link href="/membership" style={{
                 padding: '16px 36px', borderRadius: 12,
                 background: 'rgba(100,255,218,0.06)',
@@ -289,7 +289,6 @@ export default function HomePage() {
           <StatCard icon="💰" value="₦2.4B" label="Total Paid Out" />
           <StatCard icon="🤖" value="94%" label="AI Accuracy" />
           <StatCard icon="🌍" value="150+" label="Countries" />
-          <StatCard icon="⚡" value="0" label="KYC Required" />
         </div>
       </section>
 
